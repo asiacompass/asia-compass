@@ -6,7 +6,7 @@ wyspa: "honshu"
 region: "chubu"
 prefektura: "yamanashi"
 kategoria: "popkultura"
-tag: "game🎮"
+tag: ["game🎮"]
 type: "atrakcja"
 lat: 35.524971113300765 
 lng: 138.72987842306654

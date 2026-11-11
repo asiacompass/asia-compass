@@ -3,16 +3,16 @@ title: "Cha Jue Jue - wiralowa herbata"
 kraj: "chiny"
 miasto: "Nanchang"
 kategoria: "jedzenie"
-tag: [""]
+tag: ["sweets🍰"]
 type: "atrakcja"
 lat: 
 lng: 
-image_url: "https://urbanvibes.id/wp-content/uploads/2025/04/Cha-Jue-Jue-Jiangxi-teh-viral-dari-China.jpg"
+image_url: "https://i.pinimg.com/736x/ea/8f/73/ea8f73fda50085e0961c1b01066d1fd8.jpg"
 cena: "Tanio $"
 rezerwacja: "Zalecana"
 sezon: "Cały rok"
 adres: "Lokalizacje sieci Cha Jue Jue w centrum Nanchang, np. w rejonie Bayi Square lub Wandat Plaza, Nanchang, Jiangxi, Chiny."
-link: ""
+link: 
 
 rozwijalne_listy:
   - tytul: "Rezerwacja"
@@ -104,12 +104,7 @@ rozwijalne_listy:
         </li>
       </ul>
 
-galeria_zdjec:
-  - url: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_eGvck3TG13tci7UAdKJXint_KmRpfHp5ZG3Ig-IJU1Vl7biAOT5Bb9w&s=10"
-  - url: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcStkM5JBhpTLbmRox5Gpbc7ei-KtKpCVjHtceIogQy3RQ&s=10"
-  - url: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRG60_732xnLhGU2aaUZZNclebHgCMdKxQDePwdNt-RxQ&s=10"
 
-instagram_reel: "https://www.instagram.com/reel/DdB9YOtoefc/?stkn=MzRlODBiNWFlZA=="
 
 ---
 

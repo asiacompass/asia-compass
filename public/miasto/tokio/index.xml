@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Tokio on Asia Compass</title>
+    <link>http://localhost:1313/asia-compass/miasto/tokio/</link>
+    <description>Recent content in Tokio on Asia Compass</description>
+    <generator>Hugo</generator>
+    <language>pl-pl</language>
+    <atom:link href="http://localhost:1313/asia-compass/miasto/tokio/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>HANA BIYORI ogród botaniczny</title>
+      <link>http://localhost:1313/asia-compass/atrakcja/japonia/hana-biyori/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/asia-compass/atrakcja/japonia/hana-biyori/</guid>
+      <description>&lt;h2 id=&#34;kwitnąca-oaza-przyszłości&#34;&gt;Kwitnąca Oaza Przyszłości&lt;/h2&gt;&#xA;&lt;p&gt;Wyobraź sobie przestrzeń, w której aromat świeżo parzonej kawy miesza się z zapachem tysięcy kwitnących kwiatów, a nad głową unosi się gigantyczny, spektakularny żyrandol złożony z ponad 300 doniczek z roślinami. HANA·BIYORI to nie zwykły ogród botaniczny, lecz pierwszy w Japonii nowoczesny park rozrywki florystycznej połączony z unikalną kawiarnią Starbucks, mieszczący się w futurystycznej szklarni w Tokio. To idealna ucieczka od zgiełku metropolii do oazy pełnej zieleni, cyfrowej sztuki i niezwykłych mieszkańców.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

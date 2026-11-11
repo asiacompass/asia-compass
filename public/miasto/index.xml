@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>Miasta on Asia Compass</title>
+    <title>Miasto on Asia Compass</title>
     <link>http://localhost:1313/asia-compass/miasto/</link>
-    <description>Recent content in Miasta on Asia Compass</description>
+    <description>Recent content in Miasto on Asia Compass</description>
     <generator>Hugo</generator>
     <language>pl-pl</language>
     <atom:link href="http://localhost:1313/asia-compass/miasto/index.xml" rel="self" type="application/rss+xml" />
@@ -288,6 +288,13 @@
       <description>&lt;p&gt;Suwon to tętniące życiem miasto-twierdza, gdzie majestatyczne, XVIII-wieczne mury obronne otaczają nowoczesne kawiarnie, a zapach słynnych grillowanych żeberek przyciąga smakoszy z całej Korei. Położony zaledwie krok od Seulu, Suwon oferuje idealny balans między monumentalną historią a wielkomiejskim rytmem. Spacerując koroną potężnych murów obronnych, masz pod stopami tętniącą życiem metropolię, a tuż obok zielone, spokojne wzgórza. Wieczorem historyczne bramy rozbłyskują tysiącami świateł, tworząc scenerię przypominającą kadry z koreańskiego dramatu historycznego.&lt;/p&gt;</description>
     </item>
     <item>
+      <title>Tokio</title>
+      <link>http://localhost:1313/asia-compass/miasto/tokio/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/asia-compass/miasto/tokio/</guid>
+      <description></description>
+    </item>
+    <item>
       <title>TOKYO</title>
       <link>http://localhost:1313/asia-compass/miasto/tokyo/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
@@ -314,6 +321,13 @@
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <guid>http://localhost:1313/asia-compass/miasto/uda/</guid>
       <description>&lt;p&gt;Uda to ukryty klejnot prefektury Nara i mistyczna oaza spokoju, w której prastare, buddyjskie świątynie toną w gęstych, wiecznie zielonych lasach, a wiejski krajobraz definiują tarasowe pola ryżowe. Z dala od zatłoczonych szlaków turystycznych, to górzyste miasto pozwala dotknąć esencji japońskiej prowincji (satoyama). Czas płynie tu wolniej, powietrze pachnie krystalicznie czystą, górską naturą, a historyczne dzielnice kupieckie zachowały swój autentyczny charakter z czasów, gdy podróżowali nimi samuraje. Uda to idealne schronienie dla poszukiwaczy duchowego wyciszenia, miłośników pieszych wędrówek oraz każdego, kto chce zobaczyć tradycyjną Japonię, która nie zmieniła się od stuleci.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>ULSAN</title>
+      <link>http://localhost:1313/asia-compass/miasto/ulsan/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/asia-compass/miasto/ulsan/</guid>
+      <description>&lt;p&gt;Ulsan to przemysłowa stolica Korei. Działają tu największa na świecie &lt;strong&gt;stocznia (Hyundai Heavy Industries)&lt;/strong&gt; oraz największy na świecie &lt;strong&gt;kompleks fabryk samochodów (Hyundai Motor Company)&lt;/strong&gt;.  Przez dekady było głównym portem wielorybniczym Korei. Dziś w dzielnicy Jangsaengpo działa unikalna wioska kulturowa i muzeum poświęcone tym ssakom, a w pobliżu można podziwiać prehistoryczne petroglify Bangudae przedstawiające polowania na wieloryby. Mimo silnie przemysłowego charakteru, miasto słynie z &lt;strong&gt;ekologicznego Ogrodu Narodowego Taehwagang&lt;/strong&gt; z imponującym lasem bambusowym Simni oraz malowniczych klifów w parku Daewangam.&lt;/p&gt;</description>
     </item>
     <item>
       <title>YONGIN</title>

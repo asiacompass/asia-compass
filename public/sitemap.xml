@@ -340,6 +340,10 @@
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url><url>
+    <loc>http://localhost:1313/asia-compass/atrakcja/japonia/hana-biyori/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url><url>
     <loc>http://localhost:1313/asia-compass/atrakcja/chiny/hengdian-world-studio/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
@@ -729,6 +733,14 @@
     <priority>0.5</priority>
   </url><url>
     <loc>http://localhost:1313/asia-compass/atrakcja/japonia/workshops/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url><url>
+    <loc>http://localhost:1313/asia-compass/miasto/tokio/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url><url>
+    <loc>http://localhost:1313/asia-compass/prefektura/tokio/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url><url>

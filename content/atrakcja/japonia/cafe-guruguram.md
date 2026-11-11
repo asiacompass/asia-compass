@@ -6,7 +6,7 @@ wyspa: "honshu"
 region: "chubu"
 prefektura: "aichi"
 kategoria: "jedzenie"
-tag: "sweets🍰"
+tag: ["sweets🍰"]
 type: "atrakcja"
 lat: 34.87532980945343
 lng: 137.0623519095434

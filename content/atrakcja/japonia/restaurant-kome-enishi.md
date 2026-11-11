@@ -6,7 +6,7 @@ wyspa: "honsiu"
 region: "chubu"
 prefektura: "shizuoka"
 kategoria: "jedzenie"
-tag: [restaurant🍜]
+tag: ["restaurant🍜"]
 type: "atrakcja"
 lat: 35.198415435675145 
 lng: 138.64601484331152
