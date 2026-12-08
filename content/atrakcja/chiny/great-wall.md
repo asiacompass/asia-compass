@@ -10,6 +10,8 @@ lng: 116.57041779981199
 image_url: "https://i.pinimg.com/1200x/c6/ea/e6/c6eae696ac775bf416a99d2cf6c722d2.jpg"
 cena: "Średnio $$"
 rezerwacja: "Zalecana"
+bilet_url: "https://affiliate.klook.com/redirect?aid=134179&aff_adid=1560243&k_site=https%3A%2F%2Fwww.klook.com%2Fpl%2Factivity%2F14942-mutianyu-great-wall-day-tour-beijing%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3D4296e0e555"
+bilet_tekst: "Kup bilet"
 sezon: "Cały rok"
 adres: "Huairou District, Chiny, 101406"
 link: "https://www.mutianyugreatwall.com/"

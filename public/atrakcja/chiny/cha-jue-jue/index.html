@@ -1024,10 +1024,6 @@ body {
             
             
             
-            <div class="attraction-banner">
-                <img src="https://i.pinimg.com/736x/ea/8f/73/ea8f73fda50085e0961c1b01066d1fd8.jpg" alt="Cha Jue Jue - wiralowa herbata" loading="lazy">
-            </div>
-            
 
 <section class="attraction-info-tile">
     <div class="meta-container">
@@ -1063,6 +1059,7 @@ body {
 
             
             
+
 
             
             
@@ -1107,6 +1104,8 @@ body {
             
             <div><strong>Adres:</strong> Lokalizacje sieci Cha Jue Jue w centrum Nanchang, np. w rejonie Bayi Square lub Wandat Plaza, Nanchang, Jiangxi, Chiny.</div>
         </div>
+
+        
     </div>
 </section>
 
@@ -1502,6 +1501,9 @@ body {
                                 <span class="sidebar-city">huanglong</span>
                             </div>
                         </a>
+                    
+                
+                    
                     
                 
                     
@@ -2805,6 +2807,8 @@ body {
         
     
 
+    
+
 
 
 <div class="country-tags-section" style="margin-top: 40px; margin-bottom: 40px;">
@@ -2976,6 +2980,35 @@ body {
 </div>
 
 <style>
+
+    .attraction-ticket-cta {
+    margin-top: 10px;
+    padding-top: 14px;
+    border-top: 1px solid rgba(0, 0, 0, 0.08);
+    display: flex;
+    justify-content: flex-start;
+}
+
+.ticket-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background-color: var(--primary-red);
+    color: #ffffff !important;
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-weight: 700;
+    font-size: 0.95rem;
+    text-decoration: none;
+    transition: transform 0.2s ease, box-shadow 0.2s ease, opacity 0.2s ease;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+}
+
+.ticket-btn:hover {
+    opacity: 0.92;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 14px rgba(0, 0, 0, 0.14);
+}
 .blog-card:hover {
     transform: translateY(-3px);
     box-shadow: 0 6px 16px rgba(0,0,0,0.08);
@@ -3331,7 +3364,7 @@ function toggleFavorite(url, title) {
         const kraj = "chiny".trim();
         const miasto = "Nanchang".trim();
         const kategoria = "jedzenie".trim();
-        const image_url = "https:\/\/i.pinimg.com\/736x\/ea\/8f\/73\/ea8f73fda50085e0961c1b01066d1fd8.jpg";
+        const image_url = "";
 
         favorites.push({ url, title, kraj, miasto, kategoria, image_url });
     }

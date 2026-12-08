@@ -10,6 +10,8 @@ lng: 110.61487465213749
 image_url: "https://i.pinimg.com/1200x/74/cb/41/74cb41483272f63ac9c6837b46db55f0.jpg"
 cena: "Średnio $$"
 rezerwacja: "Tak"
+bilet_url: "https://www.trip.com/t/0ijOLVqERW2"
+bilet_tekst: "Kup bilet"
 sezon: "Cały rok"
 adres: "Huanglong Cave Scenic Area, Hekou Village, Suoxiyu Town, Wulingyuan District, Zhangjiajie, Hunan, China"
 link: ""

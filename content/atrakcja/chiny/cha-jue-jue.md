@@ -7,7 +7,7 @@ tag: ["sweets🍰"]
 type: "atrakcja"
 lat: 
 lng: 
-image_url: "https://i.pinimg.com/736x/ea/8f/73/ea8f73fda50085e0961c1b01066d1fd8.jpg"
+image_url: ""
 cena: "Tanio $"
 rezerwacja: "Zalecana"
 sezon: "Cały rok"

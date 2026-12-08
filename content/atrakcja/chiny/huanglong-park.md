@@ -10,6 +10,8 @@ tag: ["unesco🏯", "game🎮",]
 cena: "Średnio $$"
 image_url: "https://images.pexels.com/photos/29702069/pexels-photo-29702069.jpeg"
 rezerwacja: "Tak"
+bilet_url: "https://www.trip.com/t/XsDFf0VQMW2"
+bilet_tekst: "Kup bilet"
 sezon: "Cały rok"
 adres: "Furong Ancient Town, Yongshun County, Xiangxi Tujia and Miao Autonomous Prefecture, Hunan, China"
 link: "https://pl.trip.com/travel-guide/attraction/yongshun/furong-town-10558754?curr=PLN&locale=pl-PL&poiType=3&scene=ticket&ext-searchpage=1&ext-mixlist=ticket_main&ext-listlocate=0&lasttraceid=1b29adf1-3b22-4833-705c-176df6907066"

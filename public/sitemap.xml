@@ -863,5 +863,9 @@
     <loc>http://localhost:1313/asia-compass/atrakcja/chiny/zhangjiajie-park/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
+  </url><url>
+    <loc>http://localhost:1313/asia-compass/atrakcja/chiny/bookstore-zahangije/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
   </url>
 </urlset>

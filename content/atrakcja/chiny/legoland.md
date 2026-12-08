@@ -10,6 +10,8 @@ tag: ["movies🎬"]
 cena: "Drogo $$$"
 image_url: "https://i.pinimg.com/1200x/16/80/95/16809552c767de8da1ddf3f864abce0b.jpg"
 rezerwacja: "Tak"
+bilet_url: "https://www.trip.com/t/b7rjMtM6UX2"
+bilet_tekst: "Kup bilet"
 sezon: "Cały rok"
 adres: "Fengjing Town, Jinshan District, Shanghai, China"
 link: "https://legolandshanghai.cn/#/"

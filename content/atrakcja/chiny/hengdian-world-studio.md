@@ -10,6 +10,9 @@ lng: 120.3175
 image_url: "https://images.pexels.com/photos/14828720/pexels-photo-14828720.jpeg"
 cena: "Średnio $$"
 rezerwacja: "Tak"
+bilet_url: "https://www.trip.com/t/NKRAqXJRMW2"
+bilet_tekst: "Kup bilet"
+
 sezon: "Cały rok"
 adres: "Hengdian Town, Dongyang, Jinhua City, Zhejiang Province, China (浙江省金华市东阳市横店镇)"
 link: "https://www.hengdianworld.com/"
