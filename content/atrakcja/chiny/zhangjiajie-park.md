@@ -10,6 +10,8 @@ lng: 110.43478845078073
 image_url: "https://i.pinimg.com/736x/ab/38/35/ab3835a33cd06f51c141d23ef8b3c24c.jpg"
 cena: "Drogo $$$"
 rezerwacja: "Zalecana"
+bilet_url: "https://affiliate.klook.com/sl/aqwtbC4"
+bilet_tekst: "Kup bilet"
 sezon: "Cały rok (sezon główny: kwiecień – październik)"
 adres: "Wulingyuan District, Zhangjiajie, Hunan, China"
 link: [DO UZUPEŁNIENIA]

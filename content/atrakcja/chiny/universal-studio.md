@@ -10,6 +10,8 @@ tag: ["movies🎬"]
 cena: "Drogo $$$"
 image_url: "https://i.pinimg.com/1200x/c8/dd/65/c8dd659ba3e3ffe52c4e464aa5953c20.jpg"
 rezerwacja: "Tak"
+bilet_url: "https://www.trip.com/t/7fz8agJQMW2"
+bilet_tekst: "Kup bilet"
 sezon: "Cały rok"
 adres: "Universal Beijing Resort, Tongzhou District, Beijing, China"
 link: "https://www.universalbeijingresort.com/zh_CN"
